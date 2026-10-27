@@ -1,8 +1,9 @@
-> [!WARNING]
-> **Outdated:** This document may contain outdated information.
-> 이 문서는 오래된 정보를 포함하고 있습니다. 개편 예정입니다.
+1. 버전에 맞는 ProtocolLib을 다운로드 합니다.
 
-1. [https://ci.dmulloy2.net/job/ProtocolLib/](https://ci.dmulloy2.net/job/ProtocolLib/)
+| 서버 버전 | ProtocolLib | 필요 Java | 다운로드 |
+|---|---|---|---|
+| 1.12.2 – 1.21.1 | 5.3.0 | 8 이상 | [GitHub 릴리스 5.3.0](https://github.com/dmulloy2/ProtocolLib/releases/tag/5.3.0) |
+| 1.21.2 – 1.21.8 | 5.4.0 | 17 이상 | [GitHub 릴리스 5.4.0](https://github.com/dmulloy2/ProtocolLib/releases/tag/5.4.0) |
+| 1.21.9 – 26.x | 개발 빌드 | 17 이상 | [Github Dev Build](https://github.com/dmulloy2/ProtocolLib/releases/tag/dev-build) |
 
-2. 맞는 버전을 선택해 다운로드한다.   
-![image](https://github.com/user-attachments/assets/3ad263a1-d589-4358-a72c-cc60c003b2ff)
+2. `plugins/` 폴더에 넣으면 됩니다.
