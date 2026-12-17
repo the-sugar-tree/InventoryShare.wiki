@@ -2,7 +2,7 @@
 
 | 서버 버전 | ProtocolLib | 필요 Java | 다운로드 |
 |---|---|---|---|
-| 1.12.2 – 1.21.1 | 5.3.0 | 8 이상 | [GitHub 릴리스 5.3.0](https://github.com/dmulloy2/ProtocolLib/releases/tag/5.3.0) |
+| 1.13 – 1.21.1 | 5.3.0 | 8 이상 | [GitHub 릴리스 5.3.0](https://github.com/dmulloy2/ProtocolLib/releases/tag/5.3.0) |
 | 1.21.2 – 1.21.8 | 5.4.0 | 17 이상 | [GitHub 릴리스 5.4.0](https://github.com/dmulloy2/ProtocolLib/releases/tag/5.4.0) |
 | 1.21.9 – 26.x | 개발 빌드 | 17 이상 | [Github Dev Build](https://github.com/dmulloy2/ProtocolLib/releases/tag/dev-build) |
 
