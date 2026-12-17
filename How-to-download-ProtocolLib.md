@@ -14,7 +14,7 @@
 | Spigot | `ProtocolLib-Spigot.jar` |
 
 > [!warning]
-> Spigot 서버에 `ProtocolLib.jar`를 넣으면 ProtocolLib이 불러와지지 않습니다(콘솔에 `Could not load 'plugins\ProtocolLib.jar'` / `Invalid plugin.yml`). 꼭 `ProtocolLib-Spigot.jar`를 받으세요.
+> Spigot 서버에 `ProtocolLib.jar`를 넣으면 ProtocolLib이 불러와지지 않습니다. 꼭 `ProtocolLib-Spigot.jar`를 받으세요.
 
 2. `plugins/` 폴더에 넣으면 됩니다.
 
